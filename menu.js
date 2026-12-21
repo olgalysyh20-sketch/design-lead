@@ -281,7 +281,6 @@ footer{padding-top:46px}h2{font-size:7.4vw}p{font-size:14px;margin:16px 0 24px}.
 <nav aria-label="Контакты">
 <div class="row"><a href="https://t.me/olga_lysykh">Telegram<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5 4H20V19"/></svg></i></a></div>
 <div class="row"><a href="mailto:art@olysyh.ru">art@olysyh.ru<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5 4H20V19"/></svg></i></a><button aria-label="Скопировать почту"></button></div>
-<div class="row"><a href="https://www.linkedin.com/in/olgalysyh">LinkedIn<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5 4H20V19"/></svg></i></a></div>
 <div class="row"><a href="tel:+79166627237">+7 916 662-72-37<i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4M5 4H20V19"/></svg></i></a><button aria-label="Скопировать телефон"></button></div>
 <output aria-live="polite"></output></nav></div>
 </footer>`;
