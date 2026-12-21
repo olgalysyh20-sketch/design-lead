@@ -6018,8 +6018,8 @@ Object.assign(window.portfolioEnglish,{
  "Оцениваю эффективность решений через Task Success Rate, Time on Task, Error Rate, SUS и CES. Использую UX-аналитику для принятия продуктовых решений.": "I measure the impact of design decisions using task success rate, time on task, error rate, SUS and CES. I use UX analytics to guide product decisions.",
  "Провожу Design Review": "Reviewing designs",
  "Вместе с командой разбираю пользовательские сценарии, проверяю состояния интерфейса и согласую доработки.": "I walk through user flows with the team, check interface states and agree on revisions.",
- "Выстраиваю дизайн-процессы": "Building design processes",
- "Интегрирую UX в DoR (Definition of Ready) и DoD (Definition of Done). Внедряю Design QA и контролирую качество реализации до релиза.": "I integrate UX into the Definition of Ready (DoR) and Definition of Done (DoD). I introduce design QA and check the implementation before release.",
+ "Выстраиваю DesignOps с нуля": "Building DesignOps from scratch",
+ "Выстраивала DesignOps с нуля и могу запустить их в новой команде. Интегрирую UX в DoR (Definition of Ready) и DoD (Definition of Done). Внедряю Design QA и контролирую качество реализации до релиза.": "I’ve built DesignOps from scratch and can set it up for a new team. I integrate UX into the Definition of Ready (DoR) and Definition of Done (DoD). I introduce design QA and check the implementation before release.",
  "Масштабирую дизайн": "Scaling design",
  "Развиваю дизайн-системы и компонентные библиотеки. Внедряю AI-инструменты и AI-агентов для прототипирования, исследований и автоматизации дизайн-процессов.": "I develop design systems and component libraries. I introduce AI tools and agents for prototyping, research and design process automation."
 });
